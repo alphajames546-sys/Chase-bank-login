@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.firstbanknigeria.com	TRUE	/	FALSE	1999999999	AWSALB	AwcIQl1XpIVHOQPTbK1/d7lLAUqmS9pMLMFLLwYr7VZDw8HOc/6X9ojMyf1Ii2BBvp9OXTVBFEDQpXctGDWcOtBqJLtrxpmkoEd4LFT8SYFZYOzQPYBcZxY1Vtzp
+www.firstbanknigeria.com	TRUE	/	FALSE	1999999999	AWSALBCORS	AwcIQl1XpIVHOQPTbK1/d7lLAUqmS9pMLMFLLwYr7VZDw8HOc/6X9ojMyf1Ii2BBvp9OXTVBFEDQpXctGDWcOtBqJLtrxpmkoEd4LFT8SYFZYOzQPYBcZxY1Vtzp
+www.firstbanknigeria.com	TRUE	/	FALSE	1999999999	SameSite	None
+
